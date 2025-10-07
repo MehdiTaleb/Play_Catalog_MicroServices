@@ -1,0 +1,17 @@
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Play.Catalog.Service.exe
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\appsettings.Development.json
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\appsettings.json
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Play.Catalog.Service.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Play.Catalog.Service.deps.json
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Play.Catalog.Service.runtimeconfig.json
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Play.Catalog.Service.pdb
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\DnsClient.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Microsoft.OpenApi.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\MongoDB.Bson.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\MongoDB.Driver.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\SharpCompress.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Snappier.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Swashbuckle.AspNetCore.Swagger.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Projects\Play.Catalog\src\Play.Catalog.Service\bin\Debug\net5.0\publish\ZstdSharp.dll
